@@ -1,0 +1,6 @@
+# Weather App - Required Python Packages
+
+requests==2.31.0      # For API calls (OpenWeather + IP location)
+colorama==0.4.6       # For colorful CLI output (optional but nice)
+rich==13.7.1          # For styled CLI output (optional, can remove if not using)
+pytest==8.3.3         # For testing your functions (optional, for tests folder)
